@@ -1,0 +1,10 @@
+# Python 3.9 - 3.12 (TensorFlow requirement). For exact versions run:  pip freeze > requirements_frozen.txt
+tensorflow>=2.15
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+joblib
+shap
+dp-accounting

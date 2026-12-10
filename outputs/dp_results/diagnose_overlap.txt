@@ -1,0 +1,82 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793941049.330656   24444 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793941066.410850   24444 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793941106.203969   24444 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\CAPSTONE_PROJECT\venv\Lib\site-packages\keras\src\backend\tensorflow\core.py:233: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+==========================================================================================
+1. WHERE DO THE DUPLICATES COME FROM?
+==========================================================================================
+
+--- SCALED (float32, used for training) files ---
+                              rows   duplicated rows
+train                    1,765,653            15,944
+validation                 378,354               716
+test                       378,355               724
+rows of test that also occur in train: 6,448
+rows of validation that also occur in train: 6,509
+rows of test that also occur in validation: 1,501
+
+--- RAW (unscaled, binary label, written by preprocess.py) files ---
+                              rows   duplicated rows
+train                    1,765,653                 0
+validation                 378,354                 0
+test                       378,355                 0
+rows of test that also occur in train: 0
+rows of validation that also occur in train: 0
+rows of test that also occur in validation: 0
+
+Reading:
+  The raw files contain NO duplicates, so the duplicates are created by scaling / float32 rounding
+  (distinct raw rows that become identical after MinMax scaling and rounding).
+
+==========================================================================================
+2. HOW MANY COPIES DO TRAIN RECORDS HAVE?
+==========================================================================================
+distinct training records: 1,749,709   records with 2 or more copies: 14,966   extra copies: 15,944
+  records with exactly 2 copies: 14,077
+  records with exactly 3 copies: 804
+  records with exactly 4 copies: 82
+  records with 5 or more copies: 3   (maximum copies of one record: 6)
+  share of duplicated records that are attacks (label 1): 0.0%
+
+  DP note: the guarantee epsilon=1.9074, delta=1e-06 is per training row. A record present k times is protected by at
+  most k x epsilon (group privacy). For the record with the most copies (k=6) that bound is epsilon <= 11.4
+  (delta <= 1.63e-02); for a record with 2 copies it is epsilon <= 3.81. Most training records have a single copy.
+
+==========================================================================================
+3. HOW MUCH DO THEY CHANGE THE RESULTS? (sensitivity analysis, threshold 0.5, no retraining)
+==========================================================================================
+full test set: 378,355 rows | test rows also in train: 6,448 | repeated inside test: 724 | de-overlapped test set: 371,327 rows (98.14% kept)
+removed rows by label: benign 7,022, attack 6
+
+A. Centralized LNN (original)
+                     Accuracy Precision   Recall       F1      FPR
+   full test           0.9789    0.9171   0.9623   0.9391   0.0177
+   de-overlapped       0.9785    0.9171   0.9623   0.9391   0.0181
+   difference         -0.0004   -0.0000  -0.0000  -0.0000  +0.0004
+
+B. Federated LNN (original)
+                     Accuracy Precision   Recall       F1      FPR
+   full test           0.9657    0.9684   0.8238   0.8903   0.0055
+   de-overlapped       0.9651    0.9684   0.8238   0.8903   0.0056
+   difference         -0.0006   +0.0000  -0.0000  +0.0000  +0.0001
+
+C. Federated LNN, same arch as DP, no DP
+                     Accuracy Precision   Recall       F1      FPR
+   full test           0.9699    0.9034   0.9201   0.9117   0.0200
+   de-overlapped       0.9693    0.9034   0.9201   0.9117   0.0204
+   difference         -0.0006   +0.0000  -0.0000  +0.0000  +0.0005
+
+D. Federated LNN + DP-SGD
+                     Accuracy Precision   Recall       F1      FPR
+   full test           0.9592    0.9553   0.7958   0.8683   0.0076
+   de-overlapped       0.9585    0.9554   0.7959   0.8684   0.0077
+   difference         -0.0008   +0.0000  +0.0001  +0.0000  +0.0002
+
+saved C:\CAPSTONE_PROJECT\outputs\dp_results\overlap_sensitivity.csv
+
+Note: the de-overlapped set is for analysis only. The main results (full test set) are unchanged.

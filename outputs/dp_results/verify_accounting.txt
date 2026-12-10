@@ -1,0 +1,16 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793767242.085903   21260 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793767252.443712   21260 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+file: fl_dp_noniid.json | sigma=1.0 clip=1.0 delta=1e-06 | clients=5
+
+PASS Step counter: every client applied exactly rounds x local_steps updates (no skipped/extra steps)  [expected 1000, got [1000]]
+PASS Sampling rate per client = batch / client size (Poisson sampling rate q)
+PASS Stored RDP epsilon is reproduced by the library for every client  [max 1.9074]
+PASS Independent from-scratch RDP accountant agrees (within 2%, never below library)  [own max 1.9134]
+PASS Independent from-scratch PLD accountant agrees with stored PLD epsilon (within 1%)  [own max 1.5602]
+PASS PLD <= RDP for every client (RDP is the conservative bound)
+PASS Reported epsilon is the worst client (smallest client, highest sampling rate)  [client 5]
+
+7/7 checks passed
+REPORT: epsilon = 1.907 (RDP, conservative) | tighter PLD bound = 1.560 | delta = 1e-06 | record-level DP per client, worst client

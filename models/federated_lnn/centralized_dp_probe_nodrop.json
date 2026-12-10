@@ -1,0 +1,32 @@
+{
+  "mode": "centralized_dp",
+  "partition": null,
+  "norm": "layer",
+  "dropout": false,
+  "l2": true,
+  "class_weights": [
+    1.0,
+    1.0
+  ],
+  "lr": 0.001,
+  "batch": 2048,
+  "seed": 42,
+  "synthetic": false,
+  "sigma": 1.0,
+  "clip": 1.0,
+  "delta": 1e-06,
+  "sampling_rate_per_client": [
+    0.0011599108092020347
+  ],
+  "steps_per_client": [
+    300
+  ],
+  "epsilon_rdp_per_client": [
+    0.8635668484765608
+  ],
+  "epsilon_rdp_max": 0.8635668484765608,
+  "epsilon_pld_per_client": [
+    0.13877714879121245
+  ],
+  "epsilon_pld_max": 0.13877714879121245
+}

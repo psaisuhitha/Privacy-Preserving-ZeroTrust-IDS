@@ -1,0 +1,15 @@
+venv/
+venv_privacy/
+dp_venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+archive/
+*.zip
+*.docx
+Abstract*.pdf
+.vscode/
+.idea/

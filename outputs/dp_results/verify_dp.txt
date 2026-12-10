@@ -1,0 +1,24 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793767207.282336   28032 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793767212.625409   28032 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793767218.469608   28032 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\CAPSTONE_PROJECT\venv\Lib\site-packages\keras\src\backend\tensorflow\core.py:233: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+PASS Original LNN (BatchNorm+dropout+L2): 89,474 params, 88,450 trainable (paper Table 1)  [89,474 / 88,450]
+PASS Original dropout rates 0.4,0.4,0.5,0.5,0.6,0.5  [[0.4, 0.4, 0.5, 0.5, 0.6, 0.5]]
+PASS DP model = same LNN with only the 3 BatchNorm layers -> LayerNorm  [[('bn_256', 'ln_256'), ('bn_128', 'ln_128'), ('classifier_bn_128', 'classifier_ln_128')]]
+PASS Per-record clipping matches reference loop (clip=0.05, incl. L2 and class weights)  [max diff 9.3e-09]
+PASS Per-record clipping matches reference loop (clip=5.0, incl. L2 and class weights)  [max diff 8.9e-07]
+PASS Sensitivity bound: ||sum of 24 clipped grads|| <= 24 x clip  [0.2739 <= 1.2000]
+PASS Gaussian noise std = sigma x clip  [0.9088 vs 0.9100]
+PASS PLD accountant matches exact analytic Gaussian epsilon (q=1, sigma=1, delta=1e-6)  [PLD 4.887 vs exact 4.887]
+PASS RDP epsilon is a valid (>= exact) upper bound  [RDP 5.222 >= exact 4.887]
+PASS Subsampled accounting: PLD <= RDP (RDP is the conservative reported value)  [RDP 1.774, PLD 1.438]
+PASS Epsilon grows with steps and shrinks with sigma
+PASS Dropout is ACTIVE in the DP gradient pass (differs from inference)
+PASS Dropout masks are re-drawn on every call
+INFO  dropout mask is SHARED by all records inside one micro-batch (TensorFlow vectorised_map behaviour). This does not affect the privacy guarantee (mask is data-independent, clipping still bounds each record), but it is not identical to standard per-record dropout; mention it in the report.
+
+13/13 checks passed

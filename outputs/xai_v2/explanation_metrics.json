@@ -1,0 +1,257 @@
+{
+  "faithfulness_deletion": [
+    {
+      "model": "A",
+      "group": "attack-predicted",
+      "n_flows": 295,
+      "k_features_removed": 1,
+      "drop_SHAP_ranking": 0.7633,
+      "drop_global_ranking": 0.3472,
+      "drop_random": 0.0364
+    },
+    {
+      "model": "A",
+      "group": "attack-predicted",
+      "n_flows": 295,
+      "k_features_removed": 2,
+      "drop_SHAP_ranking": 0.9253,
+      "drop_global_ranking": 0.5911,
+      "drop_random": 0.0744
+    },
+    {
+      "model": "A",
+      "group": "attack-predicted",
+      "n_flows": 295,
+      "k_features_removed": 3,
+      "drop_SHAP_ranking": 0.926,
+      "drop_global_ranking": 0.8063,
+      "drop_random": 0.1023
+    },
+    {
+      "model": "A",
+      "group": "attack-predicted",
+      "n_flows": 295,
+      "k_features_removed": 5,
+      "drop_SHAP_ranking": 0.9265,
+      "drop_global_ranking": 0.8191,
+      "drop_random": 0.1675
+    },
+    {
+      "model": "A",
+      "group": "attack-predicted",
+      "n_flows": 295,
+      "k_features_removed": 10,
+      "drop_SHAP_ranking": 0.9259,
+      "drop_global_ranking": 0.7752,
+      "drop_random": 0.3147
+    },
+    {
+      "model": "A",
+      "group": "attack-predicted",
+      "n_flows": 295,
+      "k_features_removed": 20,
+      "drop_SHAP_ranking": 0.9263,
+      "drop_global_ranking": 0.8924,
+      "drop_random": 0.5058
+    },
+    {
+      "model": "A",
+      "group": "benign-predicted",
+      "n_flows": 305,
+      "k_features_removed": 1,
+      "drop_SHAP_ranking": 0.0384,
+      "drop_global_ranking": 0.0212,
+      "drop_random": 0.0024
+    },
+    {
+      "model": "A",
+      "group": "benign-predicted",
+      "n_flows": 305,
+      "k_features_removed": 2,
+      "drop_SHAP_ranking": 0.086,
+      "drop_global_ranking": 0.0347,
+      "drop_random": 0.0029
+    },
+    {
+      "model": "A",
+      "group": "benign-predicted",
+      "n_flows": 305,
+      "k_features_removed": 3,
+      "drop_SHAP_ranking": 0.0922,
+      "drop_global_ranking": 0.0147,
+      "drop_random": 0.0024
+    },
+    {
+      "model": "A",
+      "group": "benign-predicted",
+      "n_flows": 305,
+      "k_features_removed": 5,
+      "drop_SHAP_ranking": 0.1371,
+      "drop_global_ranking": 0.0859,
+      "drop_random": 0.0051
+    },
+    {
+      "model": "A",
+      "group": "benign-predicted",
+      "n_flows": 305,
+      "k_features_removed": 10,
+      "drop_SHAP_ranking": 0.2451,
+      "drop_global_ranking": 0.1537,
+      "drop_random": 0.0024
+    },
+    {
+      "model": "A",
+      "group": "benign-predicted",
+      "n_flows": 305,
+      "k_features_removed": 20,
+      "drop_SHAP_ranking": 0.1387,
+      "drop_global_ranking": -0.0147,
+      "drop_random": 0.0026
+    },
+    {
+      "model": "D",
+      "group": "attack-predicted",
+      "n_flows": 237,
+      "k_features_removed": 1,
+      "drop_SHAP_ranking": 0.2913,
+      "drop_global_ranking": 0.0665,
+      "drop_random": 0.0124
+    },
+    {
+      "model": "D",
+      "group": "attack-predicted",
+      "n_flows": 237,
+      "k_features_removed": 2,
+      "drop_SHAP_ranking": 0.4779,
+      "drop_global_ranking": 0.1697,
+      "drop_random": 0.024
+    },
+    {
+      "model": "D",
+      "group": "attack-predicted",
+      "n_flows": 237,
+      "k_features_removed": 3,
+      "drop_SHAP_ranking": 0.586,
+      "drop_global_ranking": 0.2501,
+      "drop_random": 0.0307
+    },
+    {
+      "model": "D",
+      "group": "attack-predicted",
+      "n_flows": 237,
+      "k_features_removed": 5,
+      "drop_SHAP_ranking": 0.6189,
+      "drop_global_ranking": 0.2992,
+      "drop_random": 0.0587
+    },
+    {
+      "model": "D",
+      "group": "attack-predicted",
+      "n_flows": 237,
+      "k_features_removed": 10,
+      "drop_SHAP_ranking": 0.9425,
+      "drop_global_ranking": 0.6015,
+      "drop_random": 0.1181
+    },
+    {
+      "model": "D",
+      "group": "attack-predicted",
+      "n_flows": 237,
+      "k_features_removed": 20,
+      "drop_SHAP_ranking": 0.9444,
+      "drop_global_ranking": 0.99,
+      "drop_random": 0.2354
+    },
+    {
+      "model": "D",
+      "group": "benign-predicted",
+      "n_flows": 363,
+      "k_features_removed": 1,
+      "drop_SHAP_ranking": 0.0556,
+      "drop_global_ranking": 0.0029,
+      "drop_random": 0.0012
+    },
+    {
+      "model": "D",
+      "group": "benign-predicted",
+      "n_flows": 363,
+      "k_features_removed": 2,
+      "drop_SHAP_ranking": 0.1562,
+      "drop_global_ranking": 0.0431,
+      "drop_random": 0.0008
+    },
+    {
+      "model": "D",
+      "group": "benign-predicted",
+      "n_flows": 363,
+      "k_features_removed": 3,
+      "drop_SHAP_ranking": 0.1973,
+      "drop_global_ranking": -0.0141,
+      "drop_random": 0.0027
+    },
+    {
+      "model": "D",
+      "group": "benign-predicted",
+      "n_flows": 363,
+      "k_features_removed": 5,
+      "drop_SHAP_ranking": 0.2418,
+      "drop_global_ranking": -0.0095,
+      "drop_random": 0.004
+    },
+    {
+      "model": "D",
+      "group": "benign-predicted",
+      "n_flows": 363,
+      "k_features_removed": 10,
+      "drop_SHAP_ranking": 0.2237,
+      "drop_global_ranking": -0.0093,
+      "drop_random": 0.0086
+    },
+    {
+      "model": "D",
+      "group": "benign-predicted",
+      "n_flows": 363,
+      "k_features_removed": 20,
+      "drop_SHAP_ranking": 0.2245,
+      "drop_global_ranking": -0.0093,
+      "drop_random": 0.0083
+    }
+  ],
+  "concentration": {
+    "A": {
+      "features_for_50pct": 5,
+      "features_for_80pct": 12,
+      "top1_share": 0.13776807087188142,
+      "top5_share": 0.5060083646293598,
+      "top10_share": 0.7671934660226057
+    },
+    "D": {
+      "features_for_50pct": 5,
+      "features_for_80pct": 12,
+      "top1_share": 0.12894380782859044,
+      "top5_share": 0.520571018825263,
+      "top10_share": 0.7506325361620331
+    }
+  },
+  "stability": {
+    "A": {
+      "spearman_all_70": 0.9712958441109375,
+      "top10_jaccard": 1.0,
+      "top20_jaccard": 1.0
+    },
+    "D": {
+      "spearman_all_70": 0.9179009448468569,
+      "top10_jaccard": 1.0,
+      "top20_jaccard": 1.0
+    }
+  },
+  "agreement_A_vs_D": {
+    "spearman_global_all_70": 0.8952202783718082,
+    "top5_jaccard": 0.25,
+    "top10_jaccard": 0.5384615384615384,
+    "top20_jaccard": 0.6666666666666666,
+    "per_flow_spearman_mean": 0.38293053689737,
+    "per_flow_spearman_median": 0.4021733994802741,
+    "flows_with_same_decision": 536
+  }
+}

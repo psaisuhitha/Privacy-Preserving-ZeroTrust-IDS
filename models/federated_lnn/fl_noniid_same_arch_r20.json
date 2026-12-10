@@ -1,0 +1,24 @@
+{
+  "mode": "fl",
+  "partition": "noniid",
+  "norm": "layer",
+  "dropout": false,
+  "l2": true,
+  "class_weights": [
+    1.0,
+    1.0
+  ],
+  "lr": 0.001,
+  "batch": 2048,
+  "seed": 42,
+  "synthetic": false,
+  "rounds": 20,
+  "local_steps": 50,
+  "client_sizes": [
+    454680,
+    397742,
+    344073,
+    294353,
+    274805
+  ]
+}

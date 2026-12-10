@@ -1,0 +1,361 @@
+PROJECT: C:\CAPSTONE_PROJECT
+
+TOP LEVEL
+  archive\                              4975.6 MB   89 files
+  audit_existing_data.py                   0.0 MB
+  check_train_distribution.py              0.0 MB
+  data\                                 4203.5 MB   20 files
+  federated_clients_noniid.zip           237.0 MB
+  fl\                                      0.1 MB   19 files
+  limitation1_backup.zip                   5.3 MB
+  models\                                  6.1 MB   20 files
+  outputs\                                 2.8 MB   69 files
+  README.md                                0.0 MB
+  requirements.txt                         0.0 MB
+  src\                                     0.2 MB   33 files
+  src.zip                                  0.1 MB
+  venv                               [virtual environment / cache: not listed]
+  venv_privacy                       [virtual environment / cache: not listed]
+
+DETAIL (folders with 30 files or fewer are listed in full; bigger ones are summarised)
+
+[archive]  0 files here,       0.0 MB
+
+[archive\old_code]  5 files here,       0.0 MB
+    bench.py                                                           0.0 MB
+    federated_dp_zat.py                                                0.0 MB
+    federated_train_lnn_backup.py                                      0.0 MB
+    federated_train_lnn_dp.py                                          0.0 MB
+    lnn_model_dp.py                                                    0.0 MB
+
+[archive\old_models]  0 files here,       0.0 MB
+
+[archive\old_models\dp_sgd_5rounds]  6 files here,       0.4 MB
+    dp_sgd_round_1.keras                                               0.1 MB
+    dp_sgd_round_2.keras                                               0.1 MB
+    dp_sgd_round_3.keras                                               0.1 MB
+    dp_sgd_round_4.keras                                               0.1 MB
+    dp_sgd_round_5.keras                                               0.1 MB
+    round_metrics.jsonl                                                0.0 MB
+
+[archive\old_models\dp_sgd_experiment]  4 files here,       0.2 MB
+    dp_sgd_model.keras                                                 0.1 MB
+    dp_sgd_model_smoke_backup.keras                                    0.1 MB
+    privacy_summary.txt                                                0.0 MB
+    smoke_metrics.json                                                 0.0 MB
+
+[archive\old_models\dp_sgd_improved]  4 files here,       0.2 MB
+    dp_sgd_round_1.keras                                               0.1 MB
+    dp_sgd_round_2.keras                                               0.1 MB
+    dp_sgd_round_3.keras                                               0.1 MB
+    round_metrics.jsonl                                                0.0 MB
+
+[archive\old_models\federated]  3 files here,       0.1 MB
+    evaluation_results.txt                                             0.0 MB
+    federated_history.csv                                              0.0 MB
+    federated_mlp_latest.keras                                         0.1 MB
+
+[archive\old_models\federated_dp]  6 files here,       1.6 MB
+    dp_fedavg_history.csv                                              0.0 MB
+    dp_fedavg_latest.keras                                             0.4 MB
+    federated_dp_zat_noniid.keras                                      0.4 MB
+    fl_nodp_iid.keras                                                  0.4 MB
+    fl_nodp_noniid.keras                                               0.4 MB
+    privacy_summary.json                                               0.0 MB
+
+[archive\old_models\federated_dp\client_partitions]  5 files here,    1057.7 MB
+    client_0.csv                                                     211.6 MB
+    client_1.csv                                                     211.5 MB
+    client_2.csv                                                     211.5 MB
+    client_3.csv                                                     211.5 MB
+    client_4.csv                                                     211.6 MB
+
+[archive\old_models\non_dp_control]  6 files here,       0.4 MB
+    non_dp_round_1.keras                                               0.1 MB
+    non_dp_round_2.keras                                               0.1 MB
+    non_dp_round_3.keras                                               0.1 MB
+    non_dp_round_4.keras                                               0.1 MB
+    non_dp_round_5.keras                                               0.1 MB
+    round_metrics.jsonl                                                0.0 MB
+
+[archive\old_outputs]  1 files here,       0.0 MB
+    2_dp_test.txt                                                      0.0 MB
+
+[archive\old_outputs\evaluation]  7 files here,       0.0 MB
+    dp_sgd_5rounds_test_metrics.csv                                    0.0 MB
+    dp_sgd_5rounds_test_metrics.json                                   0.0 MB
+    dp_sgd_round5_threshold.json                                       0.0 MB
+    dp_sgd_round5_threshold_test.json                                  0.0 MB
+    dp_sgd_rounds_test_metrics.csv                                     0.0 MB
+    dp_sgd_rounds_test_metrics.json                                    0.0 MB
+    dp_sgd_test_metrics.json                                           0.0 MB
+
+[archive\old_outputs\federated_lnn]  0 files here,       0.0 MB
+
+[archive\old_outputs\federated_lnn\run_20261027_232128]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn\run_20261027_232128\round_1]  2 files here,       0.4 MB
+    global_lnn.keras                                                   0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp]  0 files here,       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261028_100938]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261028_100938\round_1]  2 files here,       0.4 MB
+    global_model.weights.h5                                            0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261028_101333]  0 files here,       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261028_104706]  0 files here,       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261028_110624]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261028_110624\round_1]  2 files here,       0.4 MB
+    global_model.weights.h5                                            0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261029_083206]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261029_083206\round_1]  2 files here,       0.4 MB
+    global_model.weights.h5                                            0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261029_110151]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261029_110151\round_1]  2 files here,       0.4 MB
+    global_model.weights.h5                                            0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261029_110515]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_dp\run_20261029_110515\round_1]  2 files here,       0.4 MB
+    global_model.weights.h5                                            0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted]  0 files here,       0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted\run_20261028_002157]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted\run_20261028_002157\round_1]  2 files here,       0.4 MB
+    global_lnn.keras                                                   0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted\run_20261028_003016]  1 files here,       0.0 MB
+    all_rounds.json                                                    0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted\run_20261028_003016\round_1]  2 files here,       0.4 MB
+    global_lnn.keras                                                   0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted\run_20261028_003016\round_2]  2 files here,       0.4 MB
+    global_lnn.keras                                                   0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\old_outputs\federated_lnn_weighted\run_20261028_003016\round_3]  2 files here,       0.4 MB
+    global_lnn.keras                                                   0.4 MB
+    metrics.json                                                       0.0 MB
+
+[archive\smote]  10 files here,       0.0 MB
+    apply_smote_sid.py                                                 0.0 MB
+    benchmark_smote_sid.py                                             0.0 MB
+    create_bd.py                                                       0.0 MB
+    create_sid.py                                                      0.0 MB
+    create_sid_bt2_smote.py                                            0.0 MB
+    prepare_sid_for_smote.py                                           0.0 MB
+    smote_config.py                                                    0.0 MB
+    test_sid_smote.py                                                  0.0 MB
+    test_smote.py                                                      0.0 MB
+    verify_sid.py                                                      0.0 MB
+
+[archive\smote\variants]  0 files here,       0.0 MB
+
+[archive\smote\variants\BD]  1 files here,    1778.5 MB
+    train_bd.csv                                                    1778.5 MB
+
+[archive\smote\variants\BD\BT2_SMOTE]  0 files here,       0.0 MB
+
+[archive\smote\variants\BD\BT3_BorderlineSMOTE]  0 files here,       0.0 MB
+
+[archive\smote\variants\HID]  0 files here,       0.0 MB
+
+[archive\smote\variants\SID]  3 files here,    2132.5 MB
+    sid_X_float32.npy                                                653.1 MB
+    sid_y_int8.npy                                                     2.3 MB
+    train_sid.csv                                                   1477.0 MB
+
+[archive\smote\variants\SID\BT2_SMOTE]  0 files here,       0.0 MB
+
+[archive\smote\variants\SID\BT3_BorderlineSMOTE]  0 files here,       0.0 MB
+
+[data]  0 files here,       0.0 MB
+
+[data\CICIDS2017]  8 files here,     843.7 MB
+    Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv                  73.6 MB
+    Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv              73.3 MB
+    Friday-WorkingHours-Morning.pcap_ISCX.csv                         55.6 MB
+    Monday-WorkingHours.pcap_ISCX.csv                                168.7 MB
+    Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv       79.3 MB
+    Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv            49.6 MB
+    Tuesday-WorkingHours.pcap_ISCX.csv                               128.8 MB
+    Wednesday-workingHours.pcap_ISCX.csv                             214.7 MB
+
+[data\federated_clients_noniid]  6 files here,    1057.7 MB
+    client_1.csv                                                     271.1 MB
+    client_2.csv                                                     237.5 MB
+    client_3.csv                                                     206.0 MB
+    client_4.csv                                                     176.9 MB
+    client_5.csv                                                     166.3 MB
+    partition_summary.json                                             0.0 MB
+
+[data\processed]  6 files here,    2302.1 MB
+    test.csv                                                         118.6 MB
+    test_scaled.csv                                                  226.6 MB
+    train.csv                                                        553.9 MB
+    train_scaled.csv                                                1057.7 MB
+    validation.csv                                                   118.7 MB
+    validation_scaled.csv                                            226.6 MB
+
+[fl]  19 files here,       0.1 MB
+    analyze_dp_thresholds.py                                           0.0 MB
+    check_dp_gradients.py                                              0.0 MB
+    evaluate_dp_sgd_5rounds.py                                         0.0 MB
+    evaluate_dp_sgd_only.py                                            0.0 MB
+    evaluate_dp_sgd_rounds.py                                          0.0 MB
+    evaluate_dp_sgd_threshold_test.py                                  0.0 MB
+    evaluate_federated_comparison.py                                   0.0 MB
+    evaluate_federated_dp.py                                           0.0 MB
+    federated_dp_sgd_5rounds.py                                        0.0 MB
+    federated_dp_sgd_improved.py                                       0.0 MB
+    federated_dp_sgd_train.py                                          0.0 MB
+    federated_dp_sgd_train_backup.py                                   0.0 MB
+    federated_dp_train.py                                              0.0 MB
+    federated_dp_train_before_fix.py                                   0.0 MB
+    federated_lnn_dp_sgd.py                                            0.0 MB
+    federated_mlp.py                                                   0.0 MB
+    federated_non_dp_control.py                                        0.0 MB
+    federated_train.py                                                 0.0 MB
+    tune_dp_sgd_threshold.py                                           0.0 MB
+
+[models]  6 files here,       3.3 MB
+    lnn_best.keras                                                     1.1 MB
+    lnn_final.keras                                                    1.1 MB
+    lnn_phase2_best.keras                                              1.1 MB
+    lnn_phase2_history.csv                                             0.0 MB
+    lnn_training_history.csv                                           0.0 MB
+    minmax_scaler.pkl                                                  0.0 MB
+
+[models\federated_lnn]  14 files here,       2.8 MB
+    centralized_dp_probe_drop.json                                     0.0 MB
+    centralized_dp_probe_drop.keras                                    0.4 MB
+    centralized_dp_probe_nodrop.json                                   0.0 MB
+    centralized_dp_probe_nodrop.keras                                  0.4 MB
+    fl_dp_noniid.json                                                  0.0 MB
+    fl_dp_noniid.keras                                                 0.4 MB
+    fl_noniid.json                                                     0.0 MB
+    fl_noniid.keras                                                    0.4 MB
+    fl_noniid_r20.json                                                 0.0 MB
+    fl_noniid_r20.keras                                                0.4 MB
+    fl_noniid_same_arch.json                                           0.0 MB
+    fl_noniid_same_arch.keras                                          0.4 MB
+    fl_noniid_same_arch_r20.json                                       0.0 MB
+    fl_noniid_same_arch_r20.keras                                      0.4 MB
+
+[outputs]  0 files here,       0.0 MB
+
+[outputs\dp_results]  10 files here,       0.0 MB
+    check_split_overlap.txt                                            0.0 MB
+    comparison_noniid.csv                                              0.0 MB
+    diagnose_dp.txt                                                    0.0 MB
+    diagnose_overlap.txt                                               0.0 MB
+    main_comparison_eps_delta.csv                                      0.0 MB
+    overlap_sensitivity.csv                                            0.0 MB
+    threshold_comparison.csv                                           0.0 MB
+    threshold_comparison_wide.csv                                      0.0 MB
+    verify_accounting.txt                                              0.0 MB
+    verify_dp.txt                                                      0.0 MB
+
+[outputs\paper_figures_bw]  20 files here,       1.2 MB
+    fig1_model_comparison_threshold_0.5.pdf                            0.0 MB
+    fig1_model_comparison_threshold_0.5.png                            0.1 MB
+    fig2_threshold_sweep.pdf                                           0.0 MB
+    fig2_threshold_sweep.png                                           0.2 MB
+    fig3_recall_vs_fpr_operating_points.pdf                            0.0 MB
+    fig3_recall_vs_fpr_operating_points.png                            0.1 MB
+    fig4_dp_training_progress.pdf                                      0.0 MB
+    fig4_dp_training_progress.png                                      0.1 MB
+    fig5_dropout_ablation_under_dp.pdf                                 0.0 MB
+    fig5_dropout_ablation_under_dp.png                                 0.1 MB
+    fig6_epsilon_per_client.pdf                                        0.0 MB
+    fig6_epsilon_per_client.png                                        0.1 MB
+    fig7_confusion_matrices_threshold_0.5.pdf                          0.0 MB
+    fig7_confusion_matrices_threshold_0.5.png                          0.1 MB
+    fig8_membership_inference_auc.pdf                                  0.0 MB
+    fig8_membership_inference_auc.png                                  0.1 MB
+    fig_confusion_2x2.pdf                                              0.0 MB
+    fig_confusion_2x2.png                                              0.1 MB
+    fig_system_overview.pdf                                            0.0 MB
+    fig_system_overview.png                                            0.1 MB
+
+[outputs\xai]  3 files here,       0.1 MB
+    lnn_shap_feature_importance.csv                                    0.0 MB
+    lnn_shap_summary.json                                              0.0 MB
+    lnn_shap_summary.png                                               0.1 MB
+
+[outputs\xai_trial]  10 files here,       0.3 MB
+    A_importance.csv                                                   0.0 MB
+    A_shap.npz                                                         0.0 MB
+    D_importance.csv                                                   0.0 MB
+    D_shap.npz                                                         0.0 MB
+    fig_xai_global.pdf                                                 0.0 MB
+    fig_xai_global.png                                                 0.1 MB
+    fig_xai_local.pdf                                                  0.0 MB
+    fig_xai_local.png                                                  0.1 MB
+    local_examples.csv                                                 0.0 MB
+    xai_summary.json                                                   0.0 MB
+
+[outputs\xai_v2]  16 files here,       0.7 MB
+    A_importance.csv                                                   0.0 MB
+    A_shap.npz                                                         0.1 MB
+    D_importance.csv                                                   0.0 MB
+    D_shap.npz                                                         0.1 MB
+    explanation_metrics.json                                           0.0 MB
+    faithfulness_deletion.csv                                          0.0 MB
+    fig_xai_agreement.pdf                                              0.0 MB
+    fig_xai_agreement.png                                              0.1 MB
+    fig_xai_faithfulness.pdf                                           0.0 MB
+    fig_xai_faithfulness.png                                           0.2 MB
+    fig_xai_global.pdf                                                 0.0 MB
+    fig_xai_global.png                                                 0.1 MB
+    fig_xai_local.pdf                                                  0.0 MB
+    fig_xai_local.png                                                  0.1 MB
+    local_examples.csv                                                 0.0 MB
+    xai_summary.json                                                   0.0 MB
+
+[outputs\xai_v2_seed43]  10 files here,       0.4 MB
+    A_importance.csv                                                   0.0 MB
+    A_shap.npz                                                         0.1 MB
+    D_importance.csv                                                   0.0 MB
+    D_shap.npz                                                         0.1 MB
+    fig_xai_global.pdf                                                 0.0 MB
+    fig_xai_global.png                                                 0.1 MB
+    fig_xai_local.pdf                                                  0.0 MB
+    fig_xai_local.png                                                  0.1 MB
+    local_examples.csv                                                 0.0 MB
+    xai_summary.json                                                   0.0 MB
+
+[src]  33 files here,       0.2 MB
+    types: .py x33
+    largest: make_paper_figures.py                                    0.0 MB
+    largest: federated_train_lnn.py                                   0.0 MB
+    largest: federated_lnn.py                                         0.0 MB
+    largest: train_lnn.py                                             0.0 MB
+    largest: explain_shap.py                                          0.0 MB

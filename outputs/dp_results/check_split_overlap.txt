@@ -1,0 +1,19 @@
+C:\CAPSTONE_PROJECT\src\check_split_overlap.py:1: SyntaxWarning: invalid escape sequence '\C'
+  """
+reading splits ...
+train=1,765,653  validation=378,354  test=378,355
+
+FAIL No duplicated record inside train  [15,944 duplicated rows]
+FAIL No duplicated record inside validation  [716 duplicated rows]
+FAIL No duplicated record inside test  [724 duplicated rows]
+FAIL No record shared between train and test  [6,448 shared rows]
+FAIL No record shared between train and validation  [6,509 shared rows]
+FAIL No record shared between validation and test  [1,501 shared rows]
+INFO  test rows whose feature vector (label ignored) also occurs in train: 6,598 (1.744% of test); of these, 150 have a different label
+
+client files: [454680, 397742, 344073, 294353, 274805] rows, total 1,765,653
+PASS Client rows add up to the training set size  [1,765,653 vs 1,765,653]
+PASS Clients hold exactly the training records, each exactly once (nothing duplicated or lost)
+FAIL No client record appears in validation or test
+
+2/9 checks passed
