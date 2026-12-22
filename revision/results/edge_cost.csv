@@ -1,0 +1,5 @@
+model,params_total,params_trainable,keras_file_KB,weights_float32_KB,MACs_per_flow,activation_KB_per_flow,keras_1flow_median_ms,keras_1flow_p95_ms,keras_1flow_p99_ms,keras_throughput_flows_per_s_batch1024,tflite_f32_KB,tflite_f32_1flow_median_ms,tflite_f32_1flow_p95_ms,tflite_f32_1flow_p99_ms,tflite_f32_decision_agreement_2000,tflite_f32_max_prob_diff,tflite_int8dyn_KB,tflite_int8dyn_1flow_median_ms,tflite_int8dyn_1flow_p95_ms,tflite_int8dyn_1flow_p99_ms,tflite_int8dyn_decision_agreement_2000,tflite_int8dyn_max_prob_diff
+A,89474,88450,1126.6,349.5,117376,7.91,0.35,0.593,0.808,257624,356.3,0.008,0.009,0.012,1.0,1e-05,112.0,0.007,0.007,0.007,0.9995,0.53751
+B,89474,88450,416.0,349.5,117376,7.91,0.375,0.689,0.959,270120,356.3,0.008,0.009,0.012,1.0,0.0,112.0,0.007,0.011,0.022,0.999,0.06079
+C,88450,88450,395.1,345.5,117376,5.28,0.359,0.443,0.575,237537,364.1,0.008,0.012,0.024,1.0,0.0,119.8,0.008,0.008,0.009,1.0,0.07103
+D,88450,88450,395.1,345.5,117376,5.28,0.324,0.425,0.529,244100,364.1,0.009,0.009,0.013,1.0,0.0,119.8,0.008,0.008,0.009,1.0,0.12923

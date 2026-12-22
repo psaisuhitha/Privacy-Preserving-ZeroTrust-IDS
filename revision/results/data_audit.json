@@ -1,0 +1,120 @@
+{
+  "rows": {
+    "train": 1765653,
+    "validation": 378354,
+    "test": 378355
+  },
+  "raw float64": {
+    "within_split_duplicate_rows": {
+      "train": 327,
+      "validation": 19,
+      "test": 16
+    },
+    "within_split_conflicting_groups": {
+      "train": 327,
+      "validation": 19,
+      "test": 16
+    },
+    "within_split_conflicting_rows": {
+      "train": 654,
+      "validation": 38,
+      "test": 32
+    },
+    "cross_split_rows_with_match": {
+      "validation rows matching train": 158,
+      "test rows matching train": 142,
+      "test rows matching validation": 36
+    },
+    "cross_split_conflicting_rows": {
+      "validation vs train": 158,
+      "test vs train": 142,
+      "test vs validation": 36
+    }
+  },
+  "raw float32": {
+    "within_split_duplicate_rows": {
+      "train": 11577,
+      "validation": 514,
+      "test": 503
+    },
+    "within_split_conflicting_groups": {
+      "train": 333,
+      "validation": 20,
+      "test": 17
+    },
+    "within_split_conflicting_rows": {
+      "train": 667,
+      "validation": 40,
+      "test": 34
+    },
+    "cross_split_rows_with_match": {
+      "validation rows matching train": 5007,
+      "test rows matching train": 4849,
+      "test rows matching validation": 1099
+    },
+    "cross_split_conflicting_rows": {
+      "validation vs train": 167,
+      "test vs train": 150,
+      "test vs validation": 38
+    }
+  },
+  "scaled float64": {
+    "within_split_duplicate_rows": {
+      "train": 330,
+      "validation": 19,
+      "test": 16
+    },
+    "within_split_conflicting_groups": {
+      "train": 327,
+      "validation": 19,
+      "test": 16
+    },
+    "within_split_conflicting_rows": {
+      "train": 654,
+      "validation": 38,
+      "test": 32
+    },
+    "cross_split_rows_with_match": {
+      "validation rows matching train": 158,
+      "test rows matching train": 142,
+      "test rows matching validation": 38
+    },
+    "cross_split_conflicting_rows": {
+      "validation vs train": 158,
+      "test vs train": 142,
+      "test vs validation": 36
+    }
+  },
+  "scaled float32 (model input)": {
+    "within_split_duplicate_rows": {
+      "train": 16277,
+      "validation": 736,
+      "test": 741
+    },
+    "within_split_conflicting_groups": {
+      "train": 333,
+      "validation": 20,
+      "test": 17
+    },
+    "within_split_conflicting_rows": {
+      "train": 667,
+      "validation": 40,
+      "test": 34
+    },
+    "cross_split_rows_with_match": {
+      "validation rows matching train": 6676,
+      "test rows matching train": 6598,
+      "test rows matching validation": 1539
+    },
+    "cross_split_conflicting_rows": {
+      "validation vs train": 167,
+      "test vs train": 150,
+      "test vs validation": 38
+    }
+  },
+  "conflicting_groups_all_splits_raw": {
+    "groups": 698,
+    "rows": 1396,
+    "groups_spanning_several_splits": 336
+  }
+}

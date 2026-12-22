@@ -1,0 +1,24 @@
+C:\CAPSTONE_PROJECT\revision\05_federated_seed.py:1: SyntaxWarning: invalid escape sequence '\d'
+  """
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797773909.856691   28428 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797773912.643553   28428 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797773949.590281   28428 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\CAPSTONE_PROJECT\venv\Lib\site-packages\keras\src\backend\tensorflow\core.py:233: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+mode=fl_dp norm=layer dropout=False L2=True class_weights=[1.0, 1.0] (NO SMOTE / oversampling)
+train=1,778,927 benign=1,480,636 attack=298,291
+client 1: 458,705 records, attack share 0.033
+client 2: 400,958 records, attack share 0.075
+client 3: 346,683 records, attack share 0.147
+client 4: 296,409 records, attack share 0.251
+client 5: 276,172 records, attack share 0.464
+[FL+DP round=5 eps=1.46] thr=0.50: ACC=0.9566 P=0.9631 R=0.7776 F1=0.8604 | thr=0.01(val-tuned): ACC=0.9589 P=0.8673 R=0.8987 F1=0.8827 | PR-AUC=0.9639 ROC-AUC=0.9898
+[FL+DP round=10 eps=1.62] thr=0.50: ACC=0.9499 P=0.8316 R=0.8887 F1=0.8592 | thr=0.80(val-tuned): ACC=0.9641 P=0.9409 R=0.8444 F1=0.8900 | PR-AUC=0.9628 ROC-AUC=0.9899
+[FL+DP round=15 eps=1.76] thr=0.50: ACC=0.9474 P=0.8484 R=0.8457 F1=0.8470 | thr=0.88(val-tuned): ACC=0.9606 P=0.9536 R=0.8103 F1=0.8762 | PR-AUC=0.9569 ROC-AUC=0.9884
+[FL+DP round=20 eps=1.90] thr=0.50: ACC=0.9439 P=0.8377 R=0.8360 F1=0.8368 | thr=0.01(val-tuned): ACC=0.9446 P=0.8208 R=0.8672 F1=0.8434 | PR-AUC=0.9407 ROC-AUC=0.9844
+PRIVACY: delta=1e-06  eps(RDP, reported)=1.900  eps(PLD, cross-check)=1.5520888996369846
+saved C:\CAPSTONE_PROJECT\revision\models\seed2\fl_dp_noniid_D.keras and .json | done in 4477s

@@ -1,0 +1,59 @@
+{
+  "pooled_rows": 2522362,
+  "original_sizes": {
+    "train": 1765653,
+    "validation": 378354,
+    "test": 378355
+  },
+  "steps": [
+    {
+      "stage": "raw feature vectors",
+      "rows_moved": 336
+    },
+    {
+      "stage": "scaled float32 model input, iteration 1",
+      "rows_moved": 14236
+    },
+    {
+      "stage": "scaled float32 model input, iteration 2",
+      "rows_moved": 0
+    }
+  ],
+  "verification": {
+    "validation rows sharing a model input with train": 0,
+    "test rows sharing a model input with train": 0,
+    "test rows sharing a model input with validation": 0,
+    "rows before / after": [
+      2522362,
+      2522362
+    ],
+    "conflicting-label vectors still spread over several splits": 0,
+    "conflicting-label vectors (kept, each inside one split)": 698,
+    "identical model-input rows inside a split (not leakage; kept)": {
+      "train": 29551,
+      "validation": 1924,
+      "test": 577
+    },
+    "rows written to disk": 2522362
+  },
+  "final_sizes": {
+    "train": {
+      "rows": 1778927,
+      "attack_share": 0.16768,
+      "moved_in_from_original": 13274,
+      "moved_out_to_other_split": 0
+    },
+    "validation": {
+      "rows": 372976,
+      "attack_share": 0.1711,
+      "moved_in_from_original": 1298,
+      "moved_out_to_other_split": 6676
+    },
+    "test": {
+      "rows": 370459,
+      "attack_share": 0.17214,
+      "moved_in_from_original": 0,
+      "moved_out_to_other_split": 7896
+    }
+  }
+}

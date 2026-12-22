@@ -1,0 +1,35 @@
+{
+  "model": "revision\\models\\seed2\\fl_noniid_B.keras",
+  "tag": "B",
+  "seed": 2,
+  "test_rows": 370459,
+  "threshold_0.5": {
+    "accuracy": 0.9630809347323186,
+    "precision": 0.9781973691746693,
+    "recall": 0.80344038135859,
+    "f1": 0.8822481080662241,
+    "fpr": 0.003723666148222781,
+    "TP": 51237,
+    "FP": 1142,
+    "FN": 12535,
+    "TN": 305545
+  },
+  "val_tuned_threshold": 0.33999999999999997,
+  "val_tuned": {
+    "accuracy": 0.9669680045565097,
+    "precision": 0.8723680978048816,
+    "recall": 0.9466066612306341,
+    "f1": 0.9079724150378654,
+    "fpr": 0.02879809056138669,
+    "TP": 60367,
+    "FP": 8832,
+    "FN": 3405,
+    "TN": 297855
+  },
+  "roc_auc": 0.9944883680849987,
+  "pr_auc": 0.9768637642526671,
+  "params": 89474,
+  "epsilon_rdp": null,
+  "epsilon_pld": null,
+  "delta": null
+}

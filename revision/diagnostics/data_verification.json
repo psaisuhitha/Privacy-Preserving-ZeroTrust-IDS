@@ -1,0 +1,139 @@
+{
+  "files": {},
+  "integrity": {
+    "same columns in all 6 files": true,
+    "n_features": 70,
+    "rows": {
+      "train": 1778927,
+      "validation": 372976,
+      "test": 370459
+    },
+    "total_rows": 2522362,
+    "attack_share": {
+      "train": 0.16768,
+      "validation": 0.1711,
+      "test": 0.17214
+    },
+    "labels_only_0_1": true,
+    "raw_vs_scaled_file_label_misaligned_rows": 0,
+    "max_abs_diff_scaled_file_vs_recomputed_float32": 0.0
+  },
+  "views": {
+    "raw64": {
+      "duplicate_feature_vectors_inside_split": {
+        "train": 628,
+        "validation": 54,
+        "test": 16
+      },
+      "duplicate_complete_records_inside_split": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "conflicting_label_vectors_inside_split": {
+        "train": 628,
+        "validation": 54,
+        "test": 16
+      },
+      "rows_sharing_vector_with_other_split": {
+        "validation rows found in train": 0,
+        "test rows found in train": 0,
+        "test rows found in validation": 0
+      }
+    },
+    "raw32": {
+      "duplicate_feature_vectors_inside_split": {
+        "train": 21464,
+        "validation": 1486,
+        "test": 453
+      },
+      "duplicate_complete_records_inside_split": {},
+      "conflicting_label_vectors_inside_split": {
+        "train": 648,
+        "validation": 55,
+        "test": 16
+      },
+      "rows_sharing_vector_with_other_split": {
+        "validation rows found in train": 57,
+        "test rows found in train": 65,
+        "test rows found in validation": 15
+      }
+    },
+    "scaled64": {
+      "duplicate_feature_vectors_inside_split": {
+        "train": 631,
+        "validation": 56,
+        "test": 16
+      },
+      "duplicate_complete_records_inside_split": {},
+      "conflicting_label_vectors_inside_split": {
+        "train": 628,
+        "validation": 54,
+        "test": 16
+      },
+      "rows_sharing_vector_with_other_split": {
+        "validation rows found in train": 0,
+        "test rows found in train": 0,
+        "test rows found in validation": 0
+      }
+    },
+    "scaled32_file": {
+      "duplicate_feature_vectors_inside_split": {
+        "train": 29551,
+        "validation": 1924,
+        "test": 577
+      },
+      "duplicate_complete_records_inside_split": {},
+      "conflicting_label_vectors_inside_split": {
+        "train": 648,
+        "validation": 55,
+        "test": 16
+      },
+      "rows_sharing_vector_with_other_split": {
+        "validation rows found in train": 0,
+        "test rows found in train": 0,
+        "test rows found in validation": 0
+      }
+    }
+  },
+  "conflicts_confirmed_on_actual_values": {
+    "groups_checked_inside_splits": 698,
+    "identical_in_all_70_features_with_different_labels": 698,
+    "hash_false_positives": 0
+  },
+  "float32_collisions": {
+    "model-input groups that merge several DISTINCT raw vectors (float32 rounding), per split": {
+      "train": 26353,
+      "validation": 1825,
+      "test": 553
+    }
+  },
+  "VERDICT": {
+    "PASS no row of one split shares its MODEL INPUT (scaled float32 as read from the file) with another split": true,
+    "PASS no raw float64 feature vector is shared between splits": true,
+    "PASS no scaled float64 vector is shared between splits": true,
+    "PASS conflicting vectors are never spread over several splits (raw64 view)": true,
+    "PASS all conflicts confirmed on actual values (no hash false positives)": true,
+    "PASS scaled files equal (raw - train min)/range in float32": true,
+    "PASS raw and scaled files have identical rows, order and labels": true,
+    "PASS labels are only 0 and 1": true,
+    "INFO raw float32 view (NOT the model input) sharing between splits": {
+      "validation rows found in train": 57,
+      "test rows found in train": 65,
+      "test rows found in validation": 15
+    },
+    "INFO duplicate model inputs INSIDE a split (kept; not leakage)": {
+      "train": 29551,
+      "validation": 1924,
+      "test": 577
+    }
+  },
+  "sha256": {
+    "train.csv": "3d783214b5c6d1f90032ce44de1d9449e9c799574650a78646a52cb1c34ca8e9",
+    "validation.csv": "40ec2342032de748ee8f88701ae8289ef7d4af6f85b6458ea9803600c4d3cfd6",
+    "test.csv": "e4b01184dcd9297d82208e2f6a109b43d06cf42817a2ecdadece73a8bcff01e1",
+    "train_scaled.csv": "43e9f1f91402f5ed7cec7d7f7f2e82441ce998a934634e119e3a131caf9bae86",
+    "validation_scaled.csv": "e116b0e253b1b7426ba714809ff050295c057bc1bebfe36d7a6f58e4378a4380",
+    "test_scaled.csv": "7c1416d20ec61210b9aee7070f8256f1edfcf7dbef14604ec28ccaa1b0997fad"
+  }
+}
